@@ -1,0 +1,37 @@
+[
+  {
+    "id": "1",
+    "sender": "promo@amazon.com",
+    "subject": "Big Sale This Weekend",
+    "body": "Save up to 50% on electronics",
+    "timestamp": "2025-01-10T10:30:00"
+  },
+  {
+    "id": "2",
+    "sender": "manager@company.com",
+    "subject": "Project Update",
+    "body": "Please review the attached document",
+    "timestamp": "2025-01-11T09:00:00"
+  },
+  {
+    "id": "3",
+    "sender": "noreply@netflix.com",
+    "subject": "Your subscription is expiring soon",
+    "body": "Your current plan ends in 3 days. Renew now to keep watching!",
+    "timestamp": "2025-01-12T14:15:22"
+  },
+  {
+    "id": "4",
+    "sender": "jennifer.smith@friends.com",
+    "subject": "Dinner this Friday?",
+    "body": "Hey! A few of us are getting together at Luca's at 7:30. You in?",
+    "timestamp": "2025-01-13T18:45:10"
+  },
+  {
+    "id": "5",
+    "sender": "alerts@chase.com",
+    "subject": "Unusual activity detected on your account",
+    "body": "We noticed a $247.89 purchase at TechWorld in Seattle. Was this you? If not, please secure your account.",
+    "timestamp": "2025-01-14T02:17:55"
+  }
+]

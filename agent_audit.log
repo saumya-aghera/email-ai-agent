@@ -1,0 +1,2 @@
+{"timestamp": "2026-01-19T15:11:48.302893", "email_id": 1, "category": "Promotion", "importance": 12, "action": "delete", "reason": "Mocked: Marketing email"}
+{"timestamp": "2026-01-19T15:19:14.900956", "email_id": 1, "category": "Critical", "importance": 91, "action": "archive", "reason": "Mocked: Important | protected category."}
