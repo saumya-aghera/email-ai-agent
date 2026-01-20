@@ -1,2 +1,10 @@
 {"timestamp": "2026-01-19T15:11:48.302893", "email_id": 1, "category": "Promotion", "importance": 12, "action": "delete", "reason": "Mocked: Marketing email"}
 {"timestamp": "2026-01-19T15:19:14.900956", "email_id": 1, "category": "Critical", "importance": 91, "action": "archive", "reason": "Mocked: Important | protected category."}
+{"timestamp": "2026-01-20T23:02:15.597225", "email_id": 1, "category": "Critical", "importance": 91, "action": ["ignore", "Default action"], "reason": "Mocked: Important | protected category."}
+{"timestamp": "2026-01-20T23:09:46.052804", "email_id": 1, "category": "Critical", "importance": 91, "action": "ignore", "reason": "Mocked: Important | protected category."}
+{"timestamp": "2026-01-20T23:09:50.247515", "email_id": 2, "category": "Critical", "importance": 91, "action": "ignore", "reason": "Mocked: Important | protected category."}
+{"timestamp": "2026-01-20T23:09:57.100269", "email_id": 1, "category": "Critical", "importance": 91, "action": "ignore", "reason": "Mocked: Important | protected category."}
+{"timestamp": "2026-01-20T23:10:48.445927", "email_id": 1, "category": "Critical", "importance": 91, "action": "ignore", "reason": "Mocked: Important | protected category."}
+{"timestamp": "2026-01-20T23:12:25.571426", "email_id": 1, "category": "Critical", "importance": 91, "action": "ignore", "reason": "Mocked: Important | protected category."}
+{"timestamp": "2026-01-20T23:16:59.823993", "email_id": 1, "category": "Critical", "importance": 91, "action": "ignore", "reason": "Mocked: Important | protected category."}
+{"timestamp": "2026-01-20T23:17:04.633201", "email_id": 2, "category": "Critical", "importance": 91, "action": "ignore", "reason": "Mocked: Important | protected category."}

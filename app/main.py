@@ -10,13 +10,21 @@ from app.memory.schema import AgentMemory
 from app.memory.store import add_memory
 from app.metrics.calculator import compute_metrics
 load_dotenv()
-from fastapi import FastAPI
+from fastapi import FastAPI, HTTPException
 from data.load_json import load_emails_from_json
 from app.llm.client import classify_email_with_llm
 from app.rules.rules import apply_rules
 from app.utils.logger import log_classification
+from fastapi.middleware.cors import CORSMiddleware
 
 app = FastAPI()
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["http://localhost:3000"],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 EMAILS = load_emails_from_json("data/inbox.json")
 
 @app.get("/metrics")
@@ -32,7 +40,7 @@ def feedback(email_id: str, feedback: str):
 def classify_email(email_id: str):
     email = next((e for e in EMAILS if str(e.id) == email_id), None)
     if not email:
-        return {"error": "Email not found"}
+        raise HTTPException(status_code=404, detail="Email not found")
 
     classification = classify_email_with_llm(email)
 

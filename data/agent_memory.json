@@ -1,1 +1,65 @@
-[]
+[
+  {
+    "email_id": "1",
+    "sender": "promo@amazon.com",
+    "category": "Critical",
+    "importance": 91,
+    "action": "ignore",
+    "feedback": null,
+    "timestamp": "2026-01-20 23:09:46.053333"
+  },
+  {
+    "email_id": "2",
+    "sender": "manager@company.com",
+    "category": "Critical",
+    "importance": 91,
+    "action": "ignore",
+    "feedback": null,
+    "timestamp": "2026-01-20 23:09:50.247866"
+  },
+  {
+    "email_id": "1",
+    "sender": "promo@amazon.com",
+    "category": "Critical",
+    "importance": 91,
+    "action": "ignore",
+    "feedback": null,
+    "timestamp": "2026-01-20 23:09:57.100775"
+  },
+  {
+    "email_id": "1",
+    "sender": "promo@amazon.com",
+    "category": "Critical",
+    "importance": 91,
+    "action": "ignore",
+    "feedback": null,
+    "timestamp": "2026-01-20 23:10:48.446451"
+  },
+  {
+    "email_id": "1",
+    "sender": "promo@amazon.com",
+    "category": "Critical",
+    "importance": 91,
+    "action": "ignore",
+    "feedback": null,
+    "timestamp": "2026-01-20 23:12:25.571840"
+  },
+  {
+    "email_id": "1",
+    "sender": "promo@amazon.com",
+    "category": "Critical",
+    "importance": 91,
+    "action": "ignore",
+    "feedback": null,
+    "timestamp": "2026-01-20 23:16:59.824179"
+  },
+  {
+    "email_id": "2",
+    "sender": "manager@company.com",
+    "category": "Critical",
+    "importance": 91,
+    "action": "ignore",
+    "feedback": null,
+    "timestamp": "2026-01-20 23:17:04.633369"
+  }
+]
